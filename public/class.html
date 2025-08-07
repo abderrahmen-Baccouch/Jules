@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Details - Classroom App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+    <!-- App Navigation Bar -->
+    <nav class="bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <a href="dashboard.html" class="text-blue-600 hover:text-blue-700">
+                        &larr; Back to Dashboard
+                    </a>
+                </div>
+                <div class="flex items-center">
+                    <span class="text-sm font-medium text-gray-700 mr-4">Welcome, Jules!</span>
+                    <a href="index.html" class="text-gray-600 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">Log Out</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="py-10">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Class Header -->
+            <div class="pb-6 border-b border-gray-200">
+                <h1 class="text-3xl font-bold text-gray-900">Introduction to Computer Science</h1>
+                <p class="mt-1 text-lg text-gray-600">Taught by Dr. Ada Lovelace</p>
+                <p class="mt-1 text-sm text-gray-500">Class Code: <span class="font-mono bg-gray-200 p-1 rounded">CS101</span></p>
+            </div>
+
+            <!-- Stream -->
+            <div class="mt-8">
+                <!-- Teacher's post new announcement form -->
+                <div class="bg-white p-4 rounded-lg shadow-md mb-8">
+                    <h3 class="font-bold text-lg">Post a new announcement</h3>
+                    <form class="mt-4">
+                        <textarea class="w-full p-2 border border-gray-300 rounded-md" rows="3" placeholder="Share something with your class..."></textarea>
+                        <div class="mt-4 flex justify-end">
+                            <button type="submit" class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-lg">
+                                Post
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Announcement 1 -->
+                <div class="bg-white p-4 rounded-lg shadow-md mb-6">
+                    <div class="flex items-center mb-4">
+                        <div class="font-bold text-gray-900">Dr. Ada Lovelace</div>
+                        <div class="ml-auto text-sm text-gray-500">Aug 6, 2025</div>
+                    </div>
+                    <p class="text-gray-800">
+                        Welcome to the class! Please review the syllabus and be prepared to discuss it during our first meeting.
+                    </p>
+                </div>
+
+                <!-- Announcement 2 -->
+                <div class="bg-white p-4 rounded-lg shadow-md mb-6">
+                    <div class="flex items-center mb-4">
+                        <div class="font-bold text-gray-900">Dr. Ada Lovelace</div>
+                        <div class="ml-auto text-sm text-gray-500">Aug 5, 2025</div>
+                    </div>
+                    <p class="text-gray-800">
+                        Reminder: The first assignment is due next Friday. You can find the details in the "Assignments" tab (coming soon!).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

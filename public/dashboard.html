@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Classroom App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+    <!-- App Navigation Bar -->
+    <nav class="bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <span class="font-bold text-xl text-blue-600">Classroom</span>
+                </div>
+                <div class="flex items-center">
+                    <span class="text-sm font-medium text-gray-700 mr-4">Welcome, Jules!</span>
+                    <a href="index.html" class="text-gray-600 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">Log Out</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Header -->
+            <div class="flex justify-between items-center pb-6 border-b border-gray-200">
+                <h1 class="text-3xl font-bold text-gray-900">Your Classes</h1>
+                <div class="flex space-x-4">
+                    <!-- For Students -->
+                    <button class="bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-lg">
+                        Join Class
+                    </button>
+                    <!-- For Teachers -->
+                    <button class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-lg">
+                        Create Class
+                    </button>
+                </div>
+            </div>
+
+            <!-- Class List -->
+            <div class="mt-8 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+                <!-- Example Class Card 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <h2 class="text-xl font-bold text-gray-900">
+                            <a href="class.html" class="hover:text-blue-600">Introduction to Computer Science</a>
+                        </h2>
+                        <p class="mt-2 text-gray-600">Taught by Dr. Ada Lovelace</p>
+                        <p class="mt-1 text-sm text-gray-500">Code: CS101</p>
+                    </div>
+                </div>
+
+                <!-- Example Class Card 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <h2 class="text-xl font-bold text-gray-900">
+                            <a href="class.html" class="hover:text-blue-600">Advanced Algorithms</a>
+                        </h2>
+                        <p class="mt-2 text-gray-600">Taught by Dr. Alan Turing</p>
+                        <p class="mt-1 text-sm text-gray-500">Code: CS501</p>
+                    </div>
+                </div>
+
+                <!-- Example Class Card (for a student who joined) -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <h2 class="text-xl font-bold text-gray-900">
+                            <a href="class.html" class="hover:text-blue-600">History of Computing</a>
+                        </h2>
+                        <p class="mt-2 text-gray-600">Taught by Prof. Grace Hopper</p>
+                         <p class="mt-1 text-sm text-gray-500">Enrolled as Student</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Placeholder for when no classes are available -->
+            <!--
+            <div class="mt-8 text-center">
+                <p class="text-lg text-gray-500">You haven't created or joined any classes yet.</p>
+                <p class="mt-2 text-sm text-gray-500">Use the buttons above to get started.</p>
+            </div>
+            -->
+        </div>
+    </main>
+
+</body>
+</html>
